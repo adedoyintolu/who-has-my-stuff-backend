@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    // Output: Node 24 supports ES2024 natively, so no down-levelling needed.
+    "target": "ES2024",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "src",
+    "outDir": "dist",
+    "sourceMap": true,
+
+    // Type safety
+    "strict": true,
+
+    // Keep tsc and tsx (esbuild, per-file) in agreement: type-only imports
+    // must be written as `import type`, so no file needs whole-program info.
+    "verbatimModuleSyntax": true,
+
+    // Explicitly include Node's types (newer TS no longer auto-loads @types/*).
+    "types": ["node"],
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
